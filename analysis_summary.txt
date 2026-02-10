@@ -1,0 +1,34 @@
+Analysis Summary
+================
+
+Part A: Employer Pressure vs. Pathway Perception
+------------------------------------------------
+Distribution of Perception (Q6) by Employer Requirement (Q49):
+Q6   Very Negative  Somewhat Negative  Neutral  Somewhat Positive  Very Positive
+Q49
+No               0               10.0     35.0               35.0           20.0
+Yes              0               14.3     50.0               21.4           14.3
+
+Interpretation:
+- Students whose employers REQUIRE/ENCOURAGE a graduate degree (Yes): 35.7% Positive, 14.3% Negative.
+- Students whose employers DO NOT require it (No): 55.0% Positive, 10.0% Negative.
+-> Students under employer pressure have a LESS POSITIVE view of the alternative pathway.
+   This suggests they might value the traditional path more or are justifying their current effort.
+
+Part B: Program Format vs. Valued Qualities
+-------------------------------------------
+Average Importance Scores (1-5 scale):
+                           Q39_1_Score  Q39_2_Score
+Q57
+Fully or mostly in person         5.00          NaN
+Fully or mostly online            4.42         3.87
+
+Interpretation:
+- Online Students: Exam Prep = 4.42, Networking = 3.87
+- In-Person Students: Exam Prep = 5.00, Networking = nan
+-> Online students prioritize CPA Exam Prep (Utility) LESS or EQUALLY to In-Person students.
+-> Cannot compare Networking (Social Capital) between In-Person students and Online students due to missing data (NaN).
+-> Online students prioritize Exam Prep over Networking.
+-> Cannot compare preferences within In-Person students due to missing data.
+
+NOTE: Very small sample size for In-Person students. Comparisons may not be statistically significant.
