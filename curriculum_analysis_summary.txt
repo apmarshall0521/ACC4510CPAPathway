@@ -1,0 +1,45 @@
+Analysis Summary
+================
+
+Part A: Curriculum Priorities (Q8)
+----------------------------------
+Comparison of Top-Ranked Subjects (Working vs Not Working):
+Top 3 Priorities for Working Students: Financial Accounting, Taxation, Auditing
+Top 3 Priorities for Non-Working Students: Financial Accounting, Auditing, Taxation
+
+Average Rankings Table (Lower = Higher Priority):
+Working_Acc            Not Working  Working
+Financial Accounting          2.64     2.53
+Taxation                      2.97     2.85
+Auditing                      2.90     3.07
+Management Accounting         3.76     3.92
+Data Analytics                4.81     4.28
+Information Systems           4.64     4.71
+Other Business                6.29     6.65
+
+Part B: The 'Unreplaceable' Value (Q24)
+---------------------------------------
+Most Frequently Ranked #1 (Hardest to Replace): CPA Exam Prep (36.2%)
+
+Classroom vs. On-the-Job Learning Interpretation:
+(Based on Q24: Harder to replace by work experience = Better taught in Classroom)
+
+Skills Most Effectively Taught in Classroom (Hardest to Replace):
+- CPA Exam Prep (Avg Rank: 2.70)
+- Technical Skills (Avg Rank: 2.79)
+- Faculty Interaction (Avg Rank: 3.45)
+
+Skills Best Learned On the Job (Easiest to Replace):
+- Internship (Avg Rank: 4.30)
+- Soft Skills (Avg Rank: 4.17)
+- Networking (Avg Rank: 3.60)
+
+Part C: Interest in Micro-credentials (Q25)
+-------------------------------------------
+Attractiveness of Graduate Certificate by Years of Work Experience (1-5 Scale):
+- 0-1 Years: 4.33
+- 2-4 Years: 4.18
+- 5+ Years: 3.45
+
+Interpretation:
+-> Professionals with MORE experience are LESS (or EQUALLY) interested in certificates than those with less experience.
